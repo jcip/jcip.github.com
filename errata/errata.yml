@@ -93,6 +93,12 @@
 -
   pages: 148
   description: 
+    The parenthetical text, "(and also causes all other threads blocked on the channel to throw ClosedByInterruptException)",
+    is incorrect. It should say, "(and causes all other threads blocked on the channel to throw AsynchronousCloseException)".
+  reporter: Ernesto Garcia Garcia
+-
+  pages: 148
+  description: 
     In <em>Asynchronous I/O with Selector</em>, it is the <tt>close</tt> method that causes
     <tt>select</tt> to return prematurely by throwing <tt>ClosedSelectedException</tt>,
     not the <tt>wakeup</tt> method. <em>(Fixed in 6th printing.)</em>
