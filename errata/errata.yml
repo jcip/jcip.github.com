@@ -94,7 +94,7 @@
   pages: 148
   description: 
     The parenthetical text, "(and also causes all other threads blocked on the channel to throw ClosedByInterruptException)",
-    is incorrect. It should say, "(and causes all other threads blocked on the channel to throw AsynchronousCloseException)".
+    is incorrect and can be removed entirely.
   reporter: Ernesto Garcia Garcia
 -
   pages: 148
